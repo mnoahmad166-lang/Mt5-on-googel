@@ -1,0 +1,306 @@
+{
+  "generated_utc": "2026-12-02 09:18:48",
+  "profiles": {
+    "A": {
+      "profile": "Profile A",
+      "candidate_id": "9cdf9311cf8a33",
+      "windows": 422,
+      "duplicate_window_keys": [],
+      "outcome_counts": {
+        "FAIL": 383,
+        "NOT_PASSED_BY_WINDOW": 39
+      },
+      "outcome_pct": {
+        "FAIL": 90.76,
+        "NOT_PASSED_BY_WINDOW": 9.24
+      },
+      "pass_rate_pct": 0.0,
+      "fail_rate_pct": 90.76,
+      "not_passed_pct": 9.24,
+      "fail_reasons": {
+        "INACTIVITY_30D": 383,
+        "END_OF_WINDOW": 11,
+        "TEST_END": 28
+      },
+      "phase1_pass_count": 0,
+      "phase2_pass_count": 0,
+      "days_to_pass_median": null,
+      "days_to_pass_mean": null,
+      "days_to_pass_min": null,
+      "days_to_pass_max": null,
+      "balance_end_total_pnl": 899.19,
+      "balance_end_mean": 2002.13,
+      "equity_end_mean": 2002.13,
+      "min_equity_min": 1949.38,
+      "max_drawdown": {
+        "median": 13.51,
+        "mean": 13.68,
+        "p90": 26.89,
+        "max": 50.62
+      },
+      "trades_total": 3640,
+      "trades_mean_per_window": 8.6,
+      "stopouts_total": 0,
+      "guard_trips_total": 0,
+      "rejected_entries_total": 2788,
+      "commission_total": 0.0,
+      "swap_total": 0.0,
+      "spread_cost_total": 784.01,
+      "symbol_breakdown": {
+        "NASUSD": {
+          "trades": 1344,
+          "net_pnl": 681.76
+        },
+        "USDJPY": {
+          "trades": 1362,
+          "net_pnl": 546.42
+        },
+        "XAUUSD": {
+          "trades": 934,
+          "net_pnl": -328.91
+        }
+      },
+      "leg_breakdown": {
+        "XJN": {
+          "trades": 3640,
+          "net_pnl": 899.27
+        }
+      },
+      "exit_reasons": {
+        "STOP": 2330,
+        "EOD_FLATTEN": 29,
+        "TP1_1R": 1228,
+        "TP2": 53
+      },
+      "reconciliation_mismatches": 0,
+      "reconciliation_max_abs_delta": 0.02,
+      "max_balance_end": 2065.32,
+      "windows_reaching_2100": 0,
+      "windows_reaching_2160": 0,
+      "reconciliation_examples": [],
+      "python_reference": {
+        "pass": 371,
+        "fail": 21,
+        "not_passed": 30
+      },
+      "windows_starting_in_real_tick_era": 379,
+      "windows_in_generated_tick_era": 43
+    },
+    "B": {
+      "profile": "Profile B",
+      "candidate_id": "d4d32d40be1f5b",
+      "windows": 422,
+      "duplicate_window_keys": [],
+      "outcome_counts": {
+        "NOT_PASSED_BY_WINDOW": 63,
+        "FAIL": 359
+      },
+      "outcome_pct": {
+        "NOT_PASSED_BY_WINDOW": 14.93,
+        "FAIL": 85.07
+      },
+      "pass_rate_pct": 0.0,
+      "fail_rate_pct": 85.07,
+      "not_passed_pct": 14.93,
+      "fail_reasons": {
+        "END_OF_WINDOW": 33,
+        "INACTIVITY_30D": 359,
+        "TEST_END": 30
+      },
+      "phase1_pass_count": 0,
+      "phase2_pass_count": 0,
+      "days_to_pass_median": null,
+      "days_to_pass_mean": null,
+      "days_to_pass_min": null,
+      "days_to_pass_max": null,
+      "balance_end_total_pnl": 1256.48,
+      "balance_end_mean": 2002.98,
+      "equity_end_mean": 2002.98,
+      "min_equity_min": 1953.43,
+      "max_drawdown": {
+        "median": 15.98,
+        "mean": 16.23,
+        "p90": 31.13,
+        "max": 46.57
+      },
+      "trades_total": 6744,
+      "trades_mean_per_window": 16.0,
+      "stopouts_total": 0,
+      "guard_trips_total": 0,
+      "rejected_entries_total": 11373,
+      "commission_total": 0.0,
+      "swap_total": 0.0,
+      "spread_cost_total": 1285.15,
+      "symbol_breakdown": {
+        "NASUSD": {
+          "trades": 2005,
+          "net_pnl": 782.28
+        },
+        "USDJPY": {
+          "trades": 3207,
+          "net_pnl": 393.79
+        },
+        "XAUUSD": {
+          "trades": 1532,
+          "net_pnl": 80.43
+        }
+      },
+      "leg_breakdown": {
+        "ORB": {
+          "trades": 1784,
+          "net_pnl": 16.57
+        },
+        "XJN": {
+          "trades": 4960,
+          "net_pnl": 1239.93
+        }
+      },
+      "exit_reasons": {
+        "STOP": 4299,
+        "TP2": 623,
+        "EOD_FLATTEN": 137,
+        "TP1_1R": 1685
+      },
+      "reconciliation_mismatches": 3,
+      "reconciliation_max_abs_delta": 0.05,
+      "max_balance_end": 2118.55,
+      "windows_reaching_2100": 2,
+      "windows_reaching_2160": 0,
+      "reconciliation_examples": [
+        {
+          "window": "127",
+          "start": "2025.06.29",
+          "delta": 0.05
+        },
+        {
+          "window": "128",
+          "start": "2025.06.30",
+          "delta": 0.05
+        },
+        {
+          "window": "129",
+          "start": "2025.07.01",
+          "delta": 0.05
+        }
+      ],
+      "python_reference": {
+        "pass": 341,
+        "fail": 51,
+        "not_passed": 30
+      },
+      "windows_starting_in_real_tick_era": 379,
+      "windows_in_generated_tick_era": 43
+    },
+    "C": {
+      "profile": "Profile C",
+      "candidate_id": "fa2b2339f0aa2d",
+      "windows": 422,
+      "duplicate_window_keys": [],
+      "outcome_counts": {
+        "NOT_PASSED_BY_WINDOW": 71,
+        "FAIL": 351
+      },
+      "outcome_pct": {
+        "NOT_PASSED_BY_WINDOW": 16.82,
+        "FAIL": 83.18
+      },
+      "pass_rate_pct": 0.0,
+      "fail_rate_pct": 83.18,
+      "not_passed_pct": 16.82,
+      "fail_reasons": {
+        "END_OF_WINDOW": 42,
+        "INACTIVITY_30D": 351,
+        "TEST_END": 29
+      },
+      "phase1_pass_count": 0,
+      "phase2_pass_count": 0,
+      "days_to_pass_median": null,
+      "days_to_pass_mean": null,
+      "days_to_pass_min": null,
+      "days_to_pass_max": null,
+      "balance_end_total_pnl": 880.64,
+      "balance_end_mean": 2002.09,
+      "equity_end_mean": 2002.09,
+      "min_equity_min": 1892.27,
+      "max_drawdown": {
+        "median": 25.56,
+        "mean": 29.31,
+        "p90": 57.92,
+        "max": 107.73
+      },
+      "trades_total": 7593,
+      "trades_mean_per_window": 18.0,
+      "stopouts_total": 0,
+      "guard_trips_total": 0,
+      "rejected_entries_total": 5031,
+      "commission_total": 0.0,
+      "swap_total": 0.0,
+      "spread_cost_total": 2234.83,
+      "symbol_breakdown": {
+        "NASUSD": {
+          "trades": 2007,
+          "net_pnl": 1181.18
+        },
+        "USDJPY": {
+          "trades": 3340,
+          "net_pnl": 33.99
+        },
+        "XAUUSD": {
+          "trades": 2246,
+          "net_pnl": -334.81
+        }
+      },
+      "leg_breakdown": {
+        "ORB": {
+          "trades": 2518,
+          "net_pnl": -1259.31
+        },
+        "XJN": {
+          "trades": 5075,
+          "net_pnl": 2139.67
+        }
+      },
+      "exit_reasons": {
+        "STOP": 4863,
+        "TP2": 800,
+        "EOD_FLATTEN": 181,
+        "TP1_1R": 1749
+      },
+      "reconciliation_mismatches": 0,
+      "reconciliation_max_abs_delta": 0.04,
+      "max_balance_end": 2130.95,
+      "windows_reaching_2100": 7,
+      "windows_reaching_2160": 0,
+      "reconciliation_examples": [],
+      "python_reference": {
+        "pass": 331,
+        "fail": 56,
+        "not_passed": 35
+      },
+      "windows_starting_in_real_tick_era": 379,
+      "windows_in_generated_tick_era": 43
+    }
+  },
+  "data_coverage": {
+    "xauusd_real_ticks_from": "2025.03.03",
+    "usdjpy_real_ticks_from": "2025.03.03",
+    "nasusd_real_ticks": "unavailable (tester generates every tick from M1)",
+    "note": "Windows starting before 2025-03-03 are replayed on MT5-generated every tick data (M1 interpolation); NASUSD is generated for the whole range. Only XAUUSD/USDJPY windows starting on/after 2025-03-03 are true real-tick replays."
+  },
+  "integrity": {
+    "unique_window_keys_all_profiles": 422,
+    "expected": 422,
+    "every_profile_has_422": true,
+    "total_simulations": 1266,
+    "equity_rows": {
+      "A": 6474,
+      "B": 12225,
+      "C": 13859
+    },
+    "ledger_rows": {
+      "A": 3640,
+      "B": 6744,
+      "C": 7593
+    }
+  }
+}

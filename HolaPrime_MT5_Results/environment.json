@@ -1,0 +1,186 @@
+{
+  "schema": "holaprime-mt5-environment-v1",
+  "generated": "2026-12-01",
+  "host": {
+    "os": "Ubuntu 24.04 (Google Cloud Shell)",
+    "wine": "WineHQ Staging 11.23",
+    "display": "Xvfb :77",
+    "tester_symbol": "XAUUSD"
+  },
+  "terminal": {
+    "name": "Hola Prime MT5 Terminal",
+    "build": 6361,
+    "server_label": "HolaPrime-Server1",
+    "account_id": "<omitted>",
+    "account_type": "demo investor (read-only)",
+    "account_currency": "USD",
+    "tester_leverage": 100,
+    "tester_margin_call_pct": 70.0,
+    "tester_margin_stopout_pct": 50.0
+  },
+  "server_symbol_count": 88,
+  "symbol_mapping": {
+    "XAUUSD": {
+      "resolved": "XAUUSD",
+      "requested": "XAUUSD",
+      "status": "RESOLVED"
+    },
+    "USDJPY": {
+      "resolved": "USDJPY",
+      "requested": "USDJPY",
+      "status": "RESOLVED"
+    },
+    "NAS100": {
+      "resolved": "NASUSD",
+      "requested": "NAS100",
+      "status": "RESOLVED_BY_EQUIVALENT",
+      "note": "No symbol named NAS100/USTEC/US100/NDX100 exists. The server's US Tech 100 index CFD is NASUSD ('US Tech 100 Index', 1 digit, tick value 0.1, contract 1). Mapped 1:1 by instrument identity, not by suffix."
+    }
+  },
+  "symbols": {
+    "XAUUSD": {
+      "description": "Gold Spot vs US Dollar",
+      "path": "Metal\\XAUUSD",
+      "digits": 2,
+      "point": 0.01,
+      "tick_size": 0.01,
+      "tick_value": 1.0,
+      "contract_size": 100.0,
+      "volume_min": 0.01,
+      "volume_max": 100.0,
+      "volume_step": 0.01,
+      "swap_long": -46.0,
+      "swap_short": 23.0,
+      "swap_mode": 1,
+      "spread_points": 10,
+      "spread_float": 1,
+      "stops_level": 0,
+      "exec_mode": 2,
+      "sessions_trade": "d1:01:05-24:00d2:01:05-24:00d3:01:05-24:00d4:01:05-24:00d5:01:05-24:00"
+    },
+    "USDJPY": {
+      "description": "US Dollar vs Japanese Yen",
+      "path": "Forex\\USDJPY",
+      "digits": 3,
+      "point": 0.001,
+      "tick_size": 0.001,
+      "tick_value": 0.635817,
+      "contract_size": 100000.0,
+      "volume_min": 0.01,
+      "volume_max": 100.0,
+      "volume_step": 0.01,
+      "swap_long": 9.25,
+      "swap_short": -30.75,
+      "swap_mode": 1,
+      "spread_points": 38,
+      "spread_float": 1,
+      "stops_level": 0,
+      "exec_mode": 2,
+      "sessions_trade": "d1:00:05-24:00d2:00:05-24:00d3:00:05-24:00d4:00:05-24:00d5:00:05-24:00"
+    },
+    "NASUSD": {
+      "description": "US Tech 100 Index",
+      "path": "CFD\\NASUSD",
+      "digits": 1,
+      "point": 0.1,
+      "tick_size": 0.1,
+      "tick_value": 0.1,
+      "contract_size": 1.0,
+      "volume_min": 0.01,
+      "volume_max": 100.0,
+      "volume_step": 0.01,
+      "swap_long": -6.75,
+      "swap_short": 0.62,
+      "swap_mode": 3,
+      "spread_points": 14,
+      "spread_float": 1,
+      "stops_level": 0,
+      "exec_mode": 2,
+      "sessions_trade": "d1:01:00-24:00d2:01:00-24:00d3:01:00-24:00d4:01:00-24:00d5:01:00-24:00"
+    }
+  },
+  "tester_clock": {
+    "canonical": "UTC",
+    "server_utc_offset": {
+      "winter": 2,
+      "summer": 3,
+      "rule": "EU DST: last Sunday March 01:00 UTC -> last Sunday October 01:00 UTC"
+    },
+    "new_york": {
+      "rule": "US DST: second Sunday March 07:00 UTC -> first Sunday November 06:00 UTC",
+      "offset_winter": -5,
+      "offset_summer": -4
+    },
+    "broker_day": "17:00 America/New_York -> 16:59:59 America/New_York next day",
+    "evidence": {
+      "note": "In the Strategy Tester TimeGMT() equals server time, so UTC is derived explicitly (not read from TimeGMT). The server session tables show a daily maintenance break 00:00-01:05 server, i.e. server midnight == the 17:00-NY broker-day boundary, which fixes the server offset at UTC+2 winter / UTC+3 summer.",
+      "xauusd_session": "Mon-Fri 01:05-24:00 server",
+      "usdjpy_session": "Mon-Fri 00:05-24:00 server"
+    },
+    "manual_verification": "PENDING: spec requires one winter and one summer day verified by hand against raw ticks; the rule tables above are implemented in HolaPrime2K_PortfolioEA.mq5 (EuOffset/UsDst/ServerToUtc/UtcToNy/NyLabel)."
+  },
+  "data_coverage": {
+    "requested": "2024-12-25 .. 2026-08-18 exclusive",
+    "m1_history_available": {
+      "XAUUSD": "2024.11.05 .. 2026.11.27",
+      "USDJPY": "2024.10.02 .. 2026.08.18 (terminal-synced window)",
+      "NASUSD": "2024.11.20 .. 2026.08.18 (terminal-synced window)"
+    },
+    "real_tick_history": {
+      "XAUUSD": {
+        "status": "PARTIAL",
+        "real_ticks_from": "2025.03.03 00:00",
+        "unavailable": "2024-12-25 .. 2025-03-02",
+        "evidence": "Tester: 'XAUUSD : 2025.01.01 - 2025.01.11 no real ticks, every tick generation used'; 'XAUUSD : real ticks begin from 2025.03.03 00:00:00'; 2026.08 window produced 3,358,885 real ticks."
+      },
+      "USDJPY": {
+        "status": "PARTIAL",
+        "real_ticks_from": "2025.03.03 00:00",
+        "unavailable": "2024-12-25 .. 2025-03-02",
+        "evidence": "Tester: 'USDJPY : real ticks begin from 2025.03.03 00:00:00'; 707,610 real ticks for 2026.08.10-17."
+      },
+      "NASUSD": {
+        "status": "UNAVAILABLE",
+        "real_ticks_from": null,
+        "unavailable": "entire range",
+        "evidence": "Tester: 'NASUSD : ... no real ticks, every tick generation used' for both 2025.03 and 2026.08 probes (tick archive is empty: 'load 34 bytes of tick data'). Index CFD has no real-tick archive on this server."
+      }
+    },
+    "tick_mode_used": {
+      "0": "every tick",
+      "4": "every tick based on real ticks (falls back to generated ticks when the archive has none, and the tester logs that per run)"
+    },
+    "disk_note": "MT5 Bases directory is symlinked to /var/tmp/mt5-bases because /home is a 4.8 GB volume; the real-tick cache for XAUUSD alone is ~680 MB."
+  },
+  "costs_and_margin": {
+    "commission": "MT5 exposes no per-symbol commission on this server; tester reports 0 commission. Python reference charged $3/lot/side on FX and Gold, $0 on indices -> MT5 results are gross of that commission (documented deviation).",
+    "spread": "floating; symbol spread property at audit: XAUUSD 10 points, USDJPY 38 points, NASUSD 14 points",
+    "swap": {
+      "XAUUSD": {
+        "long": -46.0,
+        "short": 23.0
+      },
+      "USDJPY": {
+        "long": 9.25,
+        "short": -30.75
+      },
+      "NASUSD": {
+        "long": -6.75,
+        "short": 0.62
+      },
+      "mode": "points"
+    },
+    "margin_reference_python": {
+      "fx_leverage": 50,
+      "gold_index_leverage": 10
+    },
+    "margin_actual_tester": {
+      "account_leverage": 100,
+      "note": "primary run uses actual tester margin via OrderCalcMargin; the 70% used-margin cap and 100% margin-level stopout are replay safeguards inside the virtual engine and are labelled as such."
+    }
+  },
+  "python_reference": {
+    "headline_oos": "Baseline 371/21/30, Mask31+ORB 0.25x 341/51/30, Mask31+ORB 0.5x 331/56/35 (pass/fail/not-passed of 422)",
+    "note": "Rolling windows overlap; 42 starts are right-censored at 2026-08-18."
+  }
+}

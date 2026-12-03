@@ -1,0 +1,19 @@
+== Wed Dec  2 06:57:45 PM UTC 2026 warm-up ==
+synced after 72s
+logs/run_window43_fix.sh: line 12: 18171 Killed                  wine "$MT5/terminal64.exe" '/config:C:\mt5-login.ini' >> "$HOME/mt5-project/logs/warm.log" 2>&1
+== Wed Dec  2 06:59:10 PM UTC 2026 profile A ==
+run_audit A exit=0
+collected hp_A_exact_window_results.csv
+collected hp_A_exact_trade_ledger.csv
+collected hp_A_exact_equity_curve.csv
+== Wed Dec  2 07:00:13 PM UTC 2026 profile B ==
+run_audit B exit=0
+collected hp_B_exact_window_results.csv
+collected hp_B_exact_trade_ledger.csv
+collected hp_B_exact_equity_curve.csv
+== Wed Dec  2 07:01:09 PM UTC 2026 profile C ==
+run_audit C exit=0
+collected hp_C_exact_window_results.csv
+collected hp_C_exact_trade_ledger.csv
+collected hp_C_exact_equity_curve.csv
+== Wed Dec  2 07:02:05 PM UTC 2026 DONE ==

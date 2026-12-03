@@ -1,0 +1,52 @@
+{
+  "scuta_reference_risk_per_trade_pct": 0.06,
+  "current_ea_pf": 1.09,
+  "best_grid_pass_pct": 99.56,
+  "best_cap_compliant_pass_pct": 99.56,
+  "zero_edge_ceiling_pct": 55.56,
+  "window_trading_days": 43,
+  "required_pf_for_targets": {
+    "tpd2_r0.003_target50": 1.949,
+    "tpd2_r0.003_target30": 1.745,
+    "tpd2_r0.005_target50": 1.475,
+    "tpd2_r0.005_target30": 1.313,
+    "tpd2_r0.0075_target50": 1.267,
+    "tpd2_r0.0075_target30": 1.121,
+    "tpd3_r0.003_target50": 1.567,
+    "tpd3_r0.003_target30": 1.424,
+    "tpd3_r0.005_target50": 1.286,
+    "tpd3_r0.005_target30": 1.162,
+    "tpd3_r0.0075_target50": 1.159,
+    "tpd3_r0.0075_target30": 1.041
+  },
+  "diversification_sharpe": {
+    "0.0": {
+      "1": 1.0,
+      "2": 1.414,
+      "3": 1.732,
+      "4": 2.0,
+      "6": 2.449
+    },
+    "0.25": {
+      "1": 1.0,
+      "2": 1.265,
+      "3": 1.414,
+      "4": 1.512,
+      "6": 1.633
+    },
+    "0.5": {
+      "1": 1.0,
+      "2": 1.155,
+      "3": 1.225,
+      "4": 1.265,
+      "6": 1.309
+    },
+    "0.75": {
+      "1": 1.0,
+      "2": 1.069,
+      "3": 1.095,
+      "4": 1.109,
+      "6": 1.124
+    }
+  }
+}
